@@ -4,65 +4,65 @@
     "name": "skills",
     "kind": "Skills",
     "description": "Anthropic's official Agent Skills examples and spec.",
-    "stars": 202181,
+    "stars": 202723,
     "official": true,
-    "asOf": "2026-11-29"
+    "asOf": "2026-11-30"
   },
   {
     "owner": "affaan-m",
     "name": "everything-claude-code",
     "kind": "Tools",
     "description": "Bundle of agents, skills, hooks, commands, and MCP setups.",
-    "stars": 312804,
-    "asOf": "2026-11-29"
+    "stars": 313515,
+    "asOf": "2026-11-30"
   },
   {
     "owner": "nextlevelbuilder",
     "name": "ui-ux-pro-max-skill",
     "kind": "Skills",
     "description": "UI and UX design skill for coding assistants.",
-    "stars": 155817,
-    "asOf": "2026-11-29"
+    "stars": 156306,
+    "asOf": "2026-11-30"
   },
   {
     "owner": "modelcontextprotocol",
     "name": "servers",
     "kind": "Tools",
     "description": "Reference implementations of MCP servers.",
-    "stars": 92345,
+    "stars": 92378,
     "official": true,
-    "asOf": "2026-11-29"
+    "asOf": "2026-11-30"
   },
   {
     "owner": "ComposioHQ",
     "name": "awesome-claude-skills",
     "kind": "Lists",
     "description": "Curated list of Claude Skills, resources, and tools.",
-    "stars": 80565,
-    "asOf": "2026-11-29"
+    "stars": 80699,
+    "asOf": "2026-11-30"
   },
   {
     "owner": "hesreallyhim",
     "name": "awesome-claude-code",
     "kind": "Lists",
     "description": "Skills, hooks, slash commands, and plugins for Claude Code.",
-    "stars": 59038,
-    "asOf": "2026-11-29"
+    "stars": 59107,
+    "asOf": "2026-11-30"
   },
   {
     "owner": "oraios",
     "name": "serena",
     "kind": "Tools",
     "description": "Semantic code search and editing, exposed as an MCP server.",
-    "stars": 31814,
-    "asOf": "2026-11-29"
+    "stars": 31854,
+    "asOf": "2026-11-30"
   },
   {
     "owner": "VoltAgent",
     "name": "awesome-claude-code-subagents",
     "kind": "Agents",
     "description": "100+ specialized Claude Code subagents.",
-    "stars": 26845,
-    "asOf": "2026-11-29"
+    "stars": 26863,
+    "asOf": "2026-11-30"
   }
 ]
